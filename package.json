@@ -1,0 +1,11 @@
+{
+  "name": "google-maps-satellite-tiles",
+  "version": "1.0.0",
+  "main": "google-maps-satellite-tiles.js",
+  "scripts": {
+    "start": "node google-maps-satellite-tiles.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
